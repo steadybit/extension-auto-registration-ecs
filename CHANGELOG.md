@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.1
+
+- build(deps): bump github.com/aws/aws-sdk-go-v2/config
+- build(deps): bump github.com/aws/aws-sdk-go-v2/service/ec2
+- build(deps): bump github.com/aws/aws-sdk-go-v2/service/ecs
+- build(deps): bump github.com/steadybit/extension-kit
+
 ## v1.1.0
 
 - build(deps): bump github.com/aws/aws-sdk-go-v2/config
