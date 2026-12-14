@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.3
+
+- build(deps): bump alpine from 3.24 to 3.25
+- build(deps): bump github.com/aws/aws-sdk-go-v2/config
+- build(deps): bump github.com/aws/aws-sdk-go-v2/service/ec2
+- build(deps): bump github.com/aws/aws-sdk-go-v2/service/ecs
+- build(deps): bump github.com/steadybit/extension-kit
+
 ## v1.1.2
 
 - build(deps): bump github.com/aws/aws-sdk-go-v2/config
