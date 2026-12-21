@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.1.4
+
+### Dependency updates
+
+- github.com/aws/aws-sdk-go-v2/* (15 modules)
+- github.com/aws/smithy-go v1.28.11 → v1.29.0
+- github.com/cenkalti/backoff/v7 v7.0.3 (added)
+- github.com/ebitengine/purego v0.11.2 (added)
+- github.com/elastic/go-sysinfo v1.15.5 → v1.16.0
+- github.com/grpc-ecosystem/grpc-gateway/v2 v2.31.0 → v2.34.0
+- github.com/steadybit/extension-kit v1.13.2 → v1.13.4
+- go.opentelemetry.io/auto/sdk v1.2.1 → v1.2.2
+- go.opentelemetry.io/otel/* v1.47.0 → v1.48.0 (7 modules)
+- go.yaml.in/yaml/v3 v3.0.5 → v3.0.6
+- golang.org/x/net v0.62.0 → v0.64.0
+- golang.org/x/text v0.43.0 → v0.44.0
+- google.golang.org/genproto/* v0.0.0-20260928230214-8a89bd6388cc → v0.0.0-20261202194610-22e8acf14972 (2 modules)
+- google.golang.org/grpc v1.84.0 → v1.85.0
+
 ## v1.1.3
 
 - build(deps): bump alpine from 3.24 to 3.25
