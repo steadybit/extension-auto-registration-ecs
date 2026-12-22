@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/aws/aws-sdk-go-v2/config v1.34.2
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.1
-	github.com/aws/aws-sdk-go-v2/service/ecs v1.107.1
+	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.1
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/jarcoal/httpmock v1.4.2
 	github.com/kelseyhightower/envconfig v1.4.0
