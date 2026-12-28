@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.5
+
+### Dependency updates
+
+- github.com/aws/aws-sdk-go-v2/* (15 modules)
+- github.com/aws/smithy-go v1.29.0 → v1.31.2
+
 ## v1.1.4
 
 ### Dependency updates
